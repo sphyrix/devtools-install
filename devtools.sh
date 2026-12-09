@@ -9,7 +9,7 @@
 # cached.
 set -euo pipefail
 
-DEFAULT_IMAGE="ghcr.io/sphyrix/devtools:0.26.0@sha256:314643d4117cd13d77a36ee643803eddc7de8be27f30b68bfd3b8ef7f65d0619"
+DEFAULT_IMAGE="ghcr.io/sphyrix/devtools:0.30.0@sha256:1783e9bdd8cf496e62a51a6661de351a6e3c1c95935eb7274a40be0c62d965fd"
 
 # Resolve image, most specific wins: DEVTOOLS_IMAGE env > .project.toml [devtools] image > pin.
 IMAGE="$DEFAULT_IMAGE"
